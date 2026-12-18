@@ -332,12 +332,19 @@
                                 </a>
 
 
-                                <a href="/delete/{{ file.name }}"
-                                   class="delete-button">
+                                <form action="/delete/{{ file.name }}"
+                                      method="POST"
+                                      class="inline-form"
+                                      onsubmit="return confirm('Delete {{ file.name }}?');">
 
-                                    🗑 Delete
+                                    <button type="submit"
+                                            class="delete-button">
 
-                                </a>
+                                        🗑 Delete
+
+                                    </button>
+
+                                </form>
 
                             </div>
 
