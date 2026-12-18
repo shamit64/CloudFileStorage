@@ -177,7 +177,7 @@
 
         <!-- UPLOAD AREA -->
 
-        <section class="upload-card">
+        <section class="upload-card" id="dropZone">
 
             <div class="upload-icon">
                 ☁
@@ -194,6 +194,7 @@
 
 
             <form action="/upload"
+                  id="uploadForm"
                   method="POST"
                   enctype="multipart/form-data">
 
@@ -210,6 +211,9 @@
                        required
                        hidden>
 
+                <span class="selected-file"
+                      id="selectedFile"></span>
+
                 <button type="submit"
                         class="upload-submit">
 
@@ -220,7 +224,7 @@
             </form>
 
             <small>
-                Supported files • PDF • DOCX • JPG • PNG • ZIP
+                Any file type • up to 25 MB
             </small>
 
         </section>

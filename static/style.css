@@ -432,6 +432,35 @@ nav {
 }
 
 
+.upload-card.dragging {
+
+    border-color: #2563eb;
+
+    background: #eff6ff;
+
+}
+
+
+.selected-file {
+
+    display: block;
+
+    margin: 10px 0;
+
+    color: #1e3a8a;
+
+    font-weight: bold;
+
+}
+
+
+.selected-file:empty {
+
+    display: none;
+
+}
+
+
 .upload-card:hover {
 
     border-color: #2563eb;
