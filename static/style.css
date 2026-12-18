@@ -767,6 +767,21 @@ tr:hover {
 
     color: #dc2626;
 
+    border: none;
+
+    cursor: pointer;
+
+    font-family: inherit;
+
+}
+
+
+.inline-form {
+
+    display: inline;
+
+    margin: 0;
+
 }
 
 
